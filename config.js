@@ -79,7 +79,10 @@ window.WEDDING_CONFIG = {
       { name: "Crema", hex: "#EFE2C6" },
       { name: "Champagne", hex: "#E7D5B8" },
       { name: "Beige claro", hex: "#DFCCB1" }
-    ]
+    ],
+    adultsOnlyTitle: "Una noche para disfrutar",
+    adultsOnlyText:
+      "Amamos a los más pequeños, pero queremos que esta noche todos —¡incluidos los papás!— puedan relajarse y disfrutar sin preocupaciones. Por eso, nuestra celebración será solo para adultos. ¡Gracias por comprendernos y acompañarnos!"
   },
 
   // Sección Fotos (Carpeta real creada en tu Google Drive)

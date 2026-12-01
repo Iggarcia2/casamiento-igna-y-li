@@ -658,6 +658,39 @@ body {
   letter-spacing: 0.04em;
 }
 
+/* Bloque aviso suave: solo adultos */
+.adults-only-box {
+  max-width: 340px;
+  margin: 34px auto 0;
+  padding-top: 26px;
+  border-top: 1px solid rgba(53, 73, 41, 0.16);
+}
+
+.line-icon--disco {
+  width: 58px;
+  height: 58px;
+  color: var(--olive-dark);
+  margin: 0 auto 8px;
+  display: block;
+}
+
+.adults-only__title {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--olive-dark);
+  margin-bottom: 10px;
+}
+
+.adults-only__text {
+  font-family: var(--font-serif);
+  font-size: 1.16rem;
+  line-height: 1.55;
+  color: var(--text-dark);
+}
+
 /* ==================== 6. FOTOS + QR ==================== */
 .photos-title {
   font-size: 3.1rem;

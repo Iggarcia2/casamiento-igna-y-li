@@ -69,6 +69,13 @@
     $("#dresscode-style").textContent = cfg.dressCode.style;
     $("#reserved-title").textContent = cfg.dressCode.reservedTitle;
     $("#reserved-note").textContent = cfg.dressCode.reservedNote;
+    if (cfg.dressCode.adultsOnlyText) {
+      $("#adults-only-title").textContent = cfg.dressCode.adultsOnlyTitle || "Una noche para disfrutar";
+      $("#adults-only-text").textContent = cfg.dressCode.adultsOnlyText;
+      $("#adults-only-box").hidden = false;
+    } else {
+      $("#adults-only-box").hidden = true;
+    }
     $("#photos-title").textContent = cfg.photos.title;
     $("#photos-desc").textContent = cfg.photos.description;
     $("#footer-names").textContent = cfg.coupleNames;

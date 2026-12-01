@@ -60,7 +60,7 @@ Expone `window.WEDDING_CONFIG` con toda la información editable sin tocar HTML 
   1. `Ceremonia`: `19:00 Hs.` — `IGLESIA SAN FRANCISCO` (`Alvear 620 · Río Cuarto, Córdoba`) + link a Google Maps.
   2. `Fiesta`: `20:30 Hs.` — `RECREO ARGENTALIA` (`Ex Ruta 36 · Río Cuarto, Córdoba`) + link a Google Maps.
 - **RSVP (`rsvp`):** `deadlineText`, `googleScriptUrl` (ya conectada y probada) y `whatsappFallback` (opcional).
-- **Regalos / Datos bancarios (`gift`):** `alias` (`"A.DEFINIR.IGNA.LI"`), `aliasPendingNote`, `cbu` (si queda vacío se oculta solo), `bank`, `holder`.
+- **Regalos / Datos bancarios (`gift`):** `alias` (`"ignayli27"`), `cbu` (si queda vacío se oculta solo), `bank`, `holder`.
 - **Dress Code (`dressCode`):** `style` (`"ELEGANTE · GALA · ELEGANTE SPORT"`), `reservedTitle`, `reservedNote` y array `reservedColors` con los 6 tonos reservados para Lilén (`Blanco`, `Blanco roto`, `Marfil`, `Crema`, `Champagne`, `Beige claro`).
 - **Fotos (`photos`):** `driveUrl` apuntando a la carpeta de Drive y texto del botón.
 - **Imágenes (`images`):** rutas a `hero`, `couple` y `eucalyptus`.
@@ -140,8 +140,8 @@ En ~30–60 segundos GitHub Pages actualiza automáticamente https://iggarcia2.g
 
 ## 5. Checklist de Pendientes para Versión Final
 
-- [ ] **Fotos definitivas:** reemplazar `assets/foto-portada.jpg` (vertical) y `assets/foto-pareja.jpg` (horizontal).
+- [x] **Fotos definitivas:** reemplazar `assets/foto-portada.jpg` (vertical) y `assets/foto-pareja.jpg` (horizontal).
 - [ ] **Canción:** agregar el archivo `assets/musica.mp3` para activar el botón `DALE PLAY!`.
-- [ ] **Alias / CBU definitivo:** actualizar `gift.alias` (y borrar `gift.aliasPendingNote`) en `config.js`.
+- [x] **Alias / CBU definitivo:** actualizar `gift.alias` (`ignayli27`) en `config.js`.
 - [ ] **Permisos de carga en Google Drive:** abrir [Fotos - Casamiento Ignacio y Lilén](https://drive.google.com/drive/folders/1orB_gO9y9F0OphedrHxoBN4p_beIe2BY) → *Compartir* → *Cualquier persona con el enlace* → rol **Editor**.
 - [ ] **Limpiar pruebas:** borrar la fila de test de la pestaña `Confirmaciones` en la [planilla de Google Sheets](https://docs.google.com/spreadsheets/d/1nDDm3WcAF4g8MtzmsxHdQ0C6Ka8rvnAVuL1oAr6RGXE/edit) antes de enviar la invitación a los invitados.

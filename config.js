@@ -58,8 +58,8 @@ window.WEDDING_CONFIG = {
   gift: {
     subtitle:
       "Tu presencia es nuestro mejor regalo. Si además deseás hacernos un presente, te dejamos nuestros datos:",
-    alias: "A.DEFINIR.IGNA.LI",
-    aliasPendingNote: "Alias provisorio — próximamente actualizaremos el definitivo.",
+    alias: "ignayli27",
+    aliasPendingNote: "",
     cbu: "",
     bank: "",
     holder: "Ignacio y Lilén"
